@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>LTC Renovations — Lorenzo Tony Castaneda | Full Home Renovations</title>
+  <meta name="description" content="LTC Renovations — Full home renovations across the United States. Electrical, plumbing, tile, cabinets, painting and complete remodels. 25 years experience." />
+  <meta name="theme-color" content="#0b5cff">
+  <!-- Open Graph -->
+  <meta property="og:title" content="LTC Renovations — Full Home Renovations" />
+  <meta property="og:description" content="Top-to-bottom home renovations across the United States. Electrical, tile, plumbing, painting, cabinets — 25 years experience." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://via.placeholder.com/1200x630.png?text=LTC+Renovations" />
+  <!-- Basic CSS (inline for single-file deploy) -->
+  <style>
+    :root{
+      --bg:#f7f9ff; --card:#ffffff; --accent:#0b5cff; --muted:#6b7280; --radius:12px;
+      --max-width:1100px;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:#0f1724;line-height:1.45}
+    .wrap{max-width:var(--max-width);margin:0 auto;padding:28px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:12px 0}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:56px;height:56px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#7dbdff);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:18px}
+    nav a{margin-left:18px;color:var(--muted);text-decoration:none;font-weight:600}
+    .hero{display:grid;grid-template-columns:1fr;gap:20px;align-items:center;padding:34px 0}
+    .hero-inner{background:linear-gradient(180deg, rgba(11,92,255,0.06), transparent);padding:24px;border-radius:16px}
+    h1{margin:0;font-size:28px}
+    p.lead{color:var(--muted);margin:10px 0 18px}
+    .cta{display:flex;gap:12px;flex-wrap:wrap}
+    .btn{padding:12px 18px;border-radius:10px;border:0;background:var(--accent);color:#fff;font-weight:700;cursor:pointer}
+    .btn.secondary{background:transparent;color:var(--accent);border:2px solid rgba(11,92,255,0.12)}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:18px}
+    .card{background:var(--card);padding:16px;border-radius:12px;box-shadow:0 6px 18px rgba(11,92,255,0.04)}
+    .services ul{list-style:none;padding:0;margin:0}
+    .services li{padding:8px 0;border-bottom:1px dashed #eef2ff;color:var(--muted)}
+    .about{display:flex;gap:20px;align-items:center;margin-top:22px}
+    .about img{width:320px;border-radius:12px;object-fit:cover;box-shadow:0 8px 26px rgba(12,24,56,0.06)}
+    .process{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+    .step{flex:1;min-width:200px; padding:14px;border-radius:12px;background:linear-gradient(180deg,#fff,#fbfdff);border:1px solid rgba(11,92,255,0.04)}
+    .gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:12px}
+    .gallery img{width:100%;height:120px;object-fit:cover;border-radius:8px}
+    .testimonials{margin-top:18px}
+    .footer{margin-top:28px;padding:18px 0;color:var(--muted);font-size:14px;border-top:1px solid rgba(11,92,255,0.04)}
+    form{display:grid;gap:10px}
+    input,textarea{padding:12px;border-radius:10px;border:1px solid #e6eefb;font-size:15px}
+    .row{display:flex;gap:8px}
+    .hidden{display:none}
+    @media (max-width:900px){
+      .grid{grid-template-columns:repeat(2,1fr)}
+      .gallery{grid-template-columns:repeat(2,1fr)}
+      .about{flex-direction:column}
+      header{flex-direction:column;align-items:flex-start}
+    }
+    @media (max-width:520px){
+      .grid{grid-template-columns:1fr}
+    }
+  </style>
+
+  <!-- Structured data (update phone/email/url as needed) -->
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"HomeAndConstructionBusiness",
+    "name":"LTC Renovations (Lorenzo Tony Castaneda)",
+    "description":"Full home renovations across the United States: electrical, tile, plumbing, painting, cabinets and complete remodels. 25 years experience.",
+    "telephone":"+1-555-555-5555",
+    "email":"info@example.com",
+    "areaServed":"US",
+    "url":"https://example.com",
+    "priceRange":"$$-$$$"
+  }
+  </script>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo" aria-hidden="true">LTC</div>
+        <div>
+          <div style="font-weight:800">LTC Renovations</div>
+          <div style="color:var(--muted);font-size:13px">Lorenzo Tony Castaneda — 25 years experience</div>
+        </div>
+      </div>
+      <nav aria-label="Main navigation">
+        <a href="#services">Services</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="hero-inner card" role="region" aria-label="Hero">
+        <h1>Top-to-bottom home renovations across the United States</h1>
+        <p class="lead">Electrical, plumbing, tile, cabinets, painting and full remodels. Licensed trades, 25 years building trust and delivering homes that feel new.</p>
+        <div class="cta">
+          <a class="btn" href="#contact" onclick="document.getElementById('contact-name').focus();return true">Request a free estimate</a>
+          <a class="btn secondary" href="tel:+15555555555">Call +1 (555) 555-5555</a>
+        </div>
+
+        <div class="grid" aria-hidden="false" style="margin-top:20px">
+          <div class="card">
+            <strong>Residential Remodels</strong>
+            <p class="muted" style="color:var(--muted);margin:8px 0 0">Kitchens, bathrooms, basements, and whole-home renovations.</p>
+          </div>
+          <div class="card">
+            <strong>Trades Covered</strong>
+            <p style="color:var(--muted);margin:8px 0 0">Electrical • Plumbing • Tile • Cabinets • Painting • HVAC coordination</p>
+          </div>
+          <div class="card">
+            <strong>Nationwide Service</strong>
+            <p style="color:var(--muted);margin:8px 0 0">Willing to work all over the United States — flexible schedules, licensed partners where required.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="services" aria-label="Services">
+      <h2 style="margin-top:22px">Services</h2>
+      <div style="display:grid;grid-template-columns:1fr 360px;gap:18px;margin-top:12px">
+        <div class="card">
+          <ul>
+            <li><strong>Complete Home Renovation</strong> — design to move-in ready</li>
+            <li><strong>Electrical</strong> — upgrades, rewiring, fixtures</li>
+            <li><strong>Plumbing</strong> — kitchens, bathrooms, rough-ins</li>
+            <li><strong>Tile & Flooring</strong> — showers, backsplashes, floors</li>
+            <li><strong>Cabinetry & Millwork</strong> — custom cabinets & installs</li>
+            <li><strong>Painting</strong> — interior and exterior finishes</li>
+            <li><strong>Project Management</strong> — permits, subcontractors, timeline</li>
+          </ul>
+        </div>
+        <aside class="card" style="align-self:start">
+          <h3 style="margin-top:0">Why choose Lorenzo?</h3>
+          <p style="color:var(--muted)">25 years in the trades, personal oversight on every job, licensed partners where required, transparent estimates and clear schedules.</p>
+          <strong>Quick facts</strong>
+          <p style="color:var(--muted);margin:6px 0 0">Insured • Licensed when needed • Nationwide work</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="about" aria-label="About">
+      <img src="https://via.placeholder.com/640x420.png?text=Renovation+Project" alt="Renovation project example" />
+      <div>
+        <h2>About Lorenzo</h2>
+        <p style="color:var(--muted)">Lorenzo Tony Castaneda has spent 25 years restoring and remodeling homes. He manages the full scope of projects from electrical and plumbing to cabinets, tile and final finishes, coordinating all trades for a smooth turnaround.</p>
+        <div style="margin-top:12px">
+          <strong>Service area:</strong> Nationwide (U.S.) — please contact to confirm coverage and licensing in your state.
+        </div>
+      </div>
+    </section>
+
+    <section class="process" aria-label="Work process">
+      <h2 style="width:100%">How we work</h2>
+      <div style="margin-top:12px;display:flex;gap:12px;flex-wrap:wrap">
+        <div class="step card">
+          <strong>1. Free consultation</strong>
+          <div style="color:var(--muted);margin-top:6px">Site visit or video call to scope project and budget.</div>
+        </div>
+        <div class="step card">
+          <strong>2. Detailed estimate</strong>
+          <div style="color:var(--muted);margin-top:6px">Transparent pricing and a clear timeline.</div>
+        </div>
+        <div class="step card">
+          <strong>3. Project delivery</strong>
+          <div style="color:var(--muted);margin-top:6px">Licensed trades, on-site supervision, quality control.</div>
+        </div>
+        <div class="step card">
+          <strong>4. Final walkthrough</strong>
+          <div style="color:var(--muted);margin-top:6px">Punchlist, corrections, and final client sign-off.</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" aria-label="Gallery" style="margin-top:18px">
+      <h2>Project gallery</h2>
+      <div class="gallery">
+        <img src="https://via.placeholder.com/400x300.png?text=Kitchen+Remodel" alt="Kitchen remodel">
+        <img src="https://via.placeholder.com/400x300.png?text=Bathroom+Tile" alt="Bathroom tile">
+        <img src="https://via.placeholder.com/400x300.png?text=Cabinet+Install" alt="Cabinet install">
+        <img src="https://via.placeholder.com/400x300.png?text=Flooring" alt="Flooring">
+      </div>
+    </section>
+
+    <section class="testimonials" aria-label="Testimonials" style="margin-top:18px">
+      <h2>Testimonials</h2>
+      <div style="display:grid;gap:12px;margin-top:8px">
+        <div class="card">
+          <strong>“Fantastic work — finished on time and better than expected.”</strong>
+          <div style="color:var(--muted);margin-top:8px">— M. Hernandez, Kitchen Remodel</div>
+        </div>
+        <div class="card">
+          <strong>“Lorenzo's team was professional and kept everything tidy.”</strong>
+          <div style="color:var(--muted);margin-top:8px">— A. Kim, Whole-home renovation</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" style="margin-top:18px">
+      <h2>Contact / Request estimate</h2>
+      <div style="display:grid;grid-template-columns:1fr 320px;gap:18px;margin-top:12px">
+        <div class="card" aria-label="Contact form">
+          <form id="contact-form" onsubmit="handleSubmit(event)" novalidate>
+            <label for="contact-name">Name</label>
+            <input id="contact-name" name="name" required placeholder="Your name">
+
+            <label for="contact-email">Email</label>
+            <input id="contact-email" name="email" type="email" required placeholder="you@example.com">
+
+            <label for="contact-phone">Phone</label>
+            <input id="contact-phone" name="phone" placeholder="+1 (555) 555-5555">
+
+            <label for="contact-message">Project details</label>
+            <textarea id="contact-message" name="message" rows="5" placeholder="Describe your project, location, and timeline..." required></textarea>
+
+            <div style="display:flex;gap:10px;margin-top:8px">
+              <button class="btn" type="submit">Send request</button>
+              <button type="button" class="btn secondary" onclick="window.location='mailto:info@example.com?subject=Estimate%20Request'">Email instead</button>
+            </div>
+            <div id="form-result" role="status" style="margin-top:10px;color:var(--muted)"></div>
+          </form>
+        </div>
+
+        <aside class="card" style="align-self:start">
+          <strong>Contact info</strong>
+          <p style="margin:8px 0;color:var(--muted)">Phone: <a href="tel:+15555555555">+1 (555) 555-5555</a><br>Email: <a href="mailto:info@example.com">info@example.com</a></p>
+          <strong>Business</strong>
+          <p style="color:var(--muted);margin:8px 0">LTC Renovations — Lorenzo Tony Castaneda<br>25 years experience • Nationwide work</p>
+        </aside>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div style="display:flex;justify-content:space-between;gap:12px;align-items:center">
+        <div>&copy; <span id="year"></span> LTC Renovations — Lorenzo Tony Castaneda</div>
+        <div style="color:var(--muted)">Licensed partners where required • Insured</div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Small JS: form handling and small niceties -->
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    function handleSubmit(e){
+      e.preventDefault();
+      const name = document.getElementById('contact-name').value.trim();
+      const email = document.getElementById('contact-email').value.trim();
+      const phone = document.getElementById('contact-phone').value.trim();
+      const message = document.getElementById('contact-message').value.trim();
+      const result = document.getElementById('form-result');
+
+      if(!name || !email || !message){
+        result.textContent = 'Please fill in name, email and a short message.';
+        return;
+      }
+
+      // Build a mailto fallback (quick, no-server)
+      const subject = encodeURIComponent('Estimate request from ' + name);
+      const body = encodeURIComponent(
+        'Name: ' + name + '\\n' +
+        'Email: ' + email + '\\n' +
+        'Phone: ' + phone + '\\n\\n' +
+        'Message:\\n' + message
+      );
+
+      // Attempt to open user's email client as fallback — informs user to email if it fails
+      window.location.href = 'mailto:info@example.com?subject=' + subject + '&body=' + body;
+
+      result.textContent = 'Your email client should open. If it does not, please email info@example.com with your request.';
+    }
+  </script>
+</body>
+</html>
